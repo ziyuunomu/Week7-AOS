@@ -1,0 +1,21 @@
+/* 引入外部資源 */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap");
+
+@import "./helper/variables";
+@import "./helper/utils";
+
+@import "./base/reset";
+@import "./base/base";
+
+@import "./components/breadcrumb";
+@import "./components/button";
+
+
+@import "./layout/header";
+@import "./layout/footer";
+
+
+@import "./pages/index";
+@import "./pages/products";
+@import "./pages/product";
+@import "./pages/brand-story";
